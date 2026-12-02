@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Trailer on Gaia Sky</title>
+    <link>https://gaiasky.space/tags/trailer/</link>
+    <description>Recent news in Trailer on Gaia Sky</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+      <atom:link href="https://gaiasky.space/tags/trailer/index.xml" rel="self" type="application/rss+xml" /> 
+      <item>
+        <title>Gaia Sky 4 release trailer</title>
+        <link>https://gaiasky.space/news/2026/gaiasky-4-trailer/</link>
+        <pubDate>Wed, 02 Dec 2026 11:20:00 +0000</pubDate>
+        <guid>https://gaiasky.space/news/2026/gaiasky-4-trailer/</guid>
+        <description>&lt;p&gt;I just want to post here the official release trailer of &lt;a href=&#34;https://gaiasky.space/news/2026/gaiasky_4.0.0/&#34;&gt;Gaia Sky 4.0&lt;/a&gt;.&lt;/p&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;figure&gt;&#xA;    &lt;div class=&#34;yt-container&#34;&gt;&#xA;        &lt;iframe &#xA;            class=&#34;yt-iframe&#34;&#xA;            src=&#34;https://www.youtube-nocookie.com/embed/pozwW1ZqvhI&#34;&#xA;            title=&#34;Gaia Sky 4 official trailer&#34;&#xA;            frameborder=&#34;0&#34;&#xA;            allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34;&#xA;            referrerpolicy=&#34;strict-origin-when-cross-origin&#34;&#xA;            allowfullscreen&gt;&#xA;        &lt;/iframe&gt;&lt;figcaption&gt;&#xA;                &lt;h4&gt;Gaia Sky 4 official trailer&lt;/h4&gt;&#xA;            &lt;/figcaption&gt;&#xA;    &lt;/div&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;</description>
+      </item>
+  </channel>
+</rss>
