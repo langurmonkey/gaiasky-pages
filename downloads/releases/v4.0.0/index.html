@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+	<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Release 4.0.0.9d427e60d | Gaia Sky</title>
+<meta name="description" content="Get Gaia Sky for your system">
+<meta name="author" content="tsagrista">
+<meta name="theme-color" content="#181818">
+<link rel="icon" type="image/png" href="https://gaiasky.space/img/icon.png">
+<link rel="canonical" href="https://gaiasky.space/downloads/releases/v4.0.0/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gaia Sky">
+<meta property="og:title" content="Release 4.0.0.9d427e60d | Gaia Sky">
+<meta property="og:description" content="Get Gaia Sky for your system">
+<meta property="og:url" content="https://gaiasky.space/downloads/releases/v4.0.0/">
+<meta property="og:image" content="https://gaiasky.space/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Release 4.0.0.9d427e60d | Gaia Sky">
+<meta property="og:locale" content="en_US">
+<meta name="generator" content="Hugo 0.170.1">
+
+
+<script>
+  (function () {
+    var bgm = [
+      'asteroids.avif', 'aurora-top.avif', 'backlit.avif', 'blackhole.avif',
+      'blur.avif', 'cluster.avif', 'constel.avif', 'crab.avif', 'datasets.avif',
+      'dramatic.avif', 'earth.avif', 'earthrise.avif', 'earthgal.avif',
+      'enterprise.avif', 'euclid.avif', 'exoplanet.avif', 'exoplanets.avif',
+      'gaia.avif', 'hst3.avif', 'iss2.avif', 'landscape.avif', 'mooncloseup.avif',
+      'moonsurface.avif', 'saturn.avif', 'scattering.avif', 'sdss.avif',
+      'sunset.avif', 'trifid.avif', 'voyager.avif'];
+    var name = bgm[Math.floor(Math.random() * bgm.length)];
+    var base = 'https:\/\/gaiasky.space\/img\/backgrounds\/';
+    var root = document.documentElement.style;
+    
+    
+    root.setProperty('--bg-image', 'url("' + base + name + '")');
+    root.setProperty('--bg-image-sm', 'url("' + base + 'sm/' + name + '")');
+  })();
+</script>
+
+
+
+<link rel="stylesheet" href="https://gaiasky.space/css/theme-yellow.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/bootstrap.min.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/gaiasky.css" />
+<link rel="stylesheet" href="https://gaiasky.space/webfonts/gaiasky-icons.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/downloads.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/releases.css" />
+<style>
+  @font-face {
+    font-family: Ethnocentric;
+    src: url('https://gaiasky.space/webfonts/ethnocentric.ttf');
+  }
+</style>
+
+
+<script src="https://gaiasky.space/js/reveal.js" defer></script>
+<script src="https://gaiasky.space/js/starfield.js" defer></script>
+
+</head>
+
+<body>
+	
+<header>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        
+        <nav class="navbar navbar-default">
+          <div class="container-fluid">
+            
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle collapsed" aria-expanded="false"
+                aria-controls="bs-example-navbar-collapse-1" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              <a class="navbar-brand" href="https://gaiasky.space/">
+                <img src="https://gaiasky.space/img/gaia-white.svg" alt="Release 4.0.0.9d427e60d Logo" aria-label="Release 4.0.0.9d427e60d">
+              </a>
+            </div>
+            
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+              <ul class="nav navbar-nav navbar-right">
+                
+                <li>
+                  <a class="" href="/" >
+                    Home
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/news/" >
+                    News
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/media/" >
+                    Gallery
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="active" href="/downloads/" >
+                    Downloads
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/docs/" >
+                    Docs
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/resources/" >
+                    Resources
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/contact/" >
+                    Contact
+                  </a>
+                </li>
+                
+                <li class="nav-icon-item">
+                  <a class="" href="https://codeberg.org/gaiasky/gaiasky" title="Source repository">
+                    <i class="gs-codeberg"></i>  
+                  </a>
+                </li>
+                
+                <li class="nav-icon-item">
+                  <a class="" href="/search/" title="Search">
+                    <i class="gs-raphael-search"></i> 
+                  </a>
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+<script>
+  
+  (function () {
+    var btn = document.querySelector('button.navbar-toggle');
+    var menu = btn && document.getElementById(btn.getAttribute('data-target').slice(1));
+    if (!menu) return;
+    btn.addEventListener('click', function () {
+      var open = menu.classList.toggle('in');
+      btn.classList.toggle('collapsed', !open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
+
+
+	
+	<main>
+		<div class="page-content">
+			<div id="breadcrumbs">
+  <ul>
+    <li><a href="/">Gaia Sky</a></li>
+    <li><a href="/downloads/">Downloads</a></li>
+    <li><a href="/downloads/releases/">Old Releases</a></li>
+    <li><a href="/downloads/releases/v4.0.0/">Release 4.0.0.9d427e60d</a></li>
+  </ul>
+</div>
+			
+
+<aside id="toc">
+  <details>
+    <summary>
+      <h4>Page contents</h4>
+    </summary>
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#features">Features</a>
+      <ul>
+        <li><a href="#three-dimensional-galaxies">Three-dimensional galaxies</a></li>
+        <li><a href="#stars">Stars</a></li>
+        <li><a href="#light-shafts">Light shafts</a></li>
+        <li><a href="#particle-effects">Particle effects</a></li>
+        <li><a href="#camera">Camera</a></li>
+        <li><a href="#objects-and-orbits">Objects and orbits</a></li>
+        <li><a href="#filters">Filters</a></li>
+        <li><a href="#settings-and-interface">Settings and interface</a></li>
+      </ul>
+    </li>
+    <li><a href="#bug-fixes">Bug Fixes</a>
+      <ul>
+        <li><a href="#sky-and-atmosphere">Sky and atmosphere</a></li>
+        <li><a href="#rendering">Rendering</a></li>
+        <li><a href="#distance-scales-and-vr">Distance scales and VR</a></li>
+        <li><a href="#camera-and-interface">Camera and interface</a></li>
+        <li><a href="#orbits-and-time">Orbits and time</a></li>
+        <li><a href="#datasets">Datasets</a></li>
+      </ul>
+    </li>
+    <li><a href="#notes-on-upgrading">Notes on upgrading</a></li>
+    <li><a href="#build">Build</a></li>
+  </ul>
+</nav>
+  </details>
+</aside>
+
+
+			
+			<div class="download-container">
+<div id="download-title">
+<i class="gs-mdi-tag"></i>
+Gaia Sky <span class="downloads-version">4.0.0</span> 
+<time class="downloads-releasedate" datetime="2026-11-27T09:32:31" title="Published: 2026-11-27T09:32:31"><i class="gs-mdi-calendar"></i> 2026-11-27</time>
+<div class="downloads-build"><i class="gs-mdi-script-text"></i> <a href="#release-notes">Release notes</a> &mdash; Build <a href="https://codeberg.org/gaiasky/gaiasky/commit/9d427e60d" target="_blank">9d427e60d</a></div></div>
+<div class="download-section">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky-4.0.0.9d427e60d.tar.gz" class="download-button"><i class="gs-mdi-zip-box icon-button"></i> TGZ package <code>.tar.gz</code><span class="download-sub">gaiasky-4.0.0.9d427e60d.tar.gz</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky-4.0.0.9d427e60d.tar.gz.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_4.0.0.9d427e60d_x86_64.appimage" class="download-button"><i class="gs-material-symbols-box icon-button"></i> AppImage <code>.appimage</code><span class="download-sub">gaiasky_4.0.0.9d427e60d_x86_64.appimage</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_4.0.0.9d427e60d_x86_64.appimage.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.deb" class="download-button"><i class="gs-mdi-debian icon-button"></i> DEB package <code>.deb</code><span class="download-sub">gaiasky_linux_4_0_0.deb</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.deb.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.rpm" class="download-button"><i class="gs-mdi-fedora icon-button"></i> RPM package <code>.rpm</code><span class="download-sub">gaiasky_linux_4_0_0.rpm</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.rpm.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.sh" class="download-button"><i class="gs-token-unix icon-button"></i> UNIX Installer <code>.sh</code><span class="download-sub">gaiasky_linux_4_0_0.sh</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.sh.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.tar.gz" class="download-button"><i class="gs-mdi-zip-box icon-button"></i> TGZ package <code>.tar.gz</code><span class="download-sub">gaiasky_linux_4_0_0.tar.gz</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_linux_4_0_0.tar.gz.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_macos_4_0_0.dmg" class="download-button"><i class="gs-fa6-brands-apple icon-button"></i> macOS <code>.dmg</code><span class="download-sub">gaiasky_macos_4_0_0.dmg</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_macos_4_0_0.dmg.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_windows-x64_4_0_0.exe" class="download-button"><i class="gs-fa6-brands-windows icon-button"></i> Windows x86-64 <code>.exe</code><span class="download-sub">gaiasky_windows-x64_4_0_0.exe</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.0.9d427e60d/gaiasky_windows-x64_4_0_0.exe.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+</div>
+</div>
+<section class="release-notes">
+<h1 id="release-notes">Release Notes</h1>
+<p>This is a major release, and accompanies the release of Gaia DR4. Hence, a major part of this release consists of the publication of new datasets based on DR4. However, Gaia Sky 4.0 also comes packed with features. Here is a summary:</p>
+<ul>
+<li>The procedural galaxy generator now works with volumetric gas, dust, and bulge components.</li>
+<li>Nearby stars are drawn in a single consistent way.</li>
+<li>Reimplementation of light shafts effect (god rays).</li>
+<li>Reimplementation of the motion particles effect.</li>
+<li>The camera gets a smoother speed curve.</li>
+<li>The scene description files learn a few new tricks.</li>
+<li>Some work on the atmospheres.</li>
+<li>A good number of long-standing bugs are fixed.</li>
+</ul>
+<h2 id="features">Features</h2>
+<h3 id="three-dimensional-galaxies">Three-dimensional galaxies</h3>
+<ul>
+<li>Galaxies created with the procedural generator can now be rendered as volumes. The new system lets you author each component separately and export the result.</li>
+<li>Dust lanes can be made to hide what lies behind them with a single toggle.</li>
+<li>Dust lanes gain structure: kinks, spurs and clumps along the arms, arms that are not perfect curves, and lanes that change width along their length.</li>
+<li>A noise mask can break any component into clumps and filaments, which is what makes a galaxy look like matter rather than like deformed liquid.</li>
+<li>Galaxies are drawn in the correct order with respect to planets and to each other, with no more parts of a galaxy appearing in front of the wrong thing.</li>
+<li>The Milky Way generated by the volume script has dimmer, more realistic bulge and gas.</li>
+</ul>
+<h3 id="stars">Stars</h3>
+<ul>
+<li>Nearby stars are drawn by a single method now, so the glow and the corona blend smoothly from a point to a disc as you approach. The &ldquo;render stars as spheres&rdquo; option is gone, along with everything behind it.</li>
+</ul>
+<h3 id="light-shafts">Light shafts</h3>
+<ul>
+<li>New light shafts (god rays) around a nearby star that is in view, blocked by whatever stands in front of it. Off by default, with a strength setting and a few quality controls. It replaces the old light scattering effect.</li>
+</ul>
+<h3 id="particle-effects">Particle effects</h3>
+<ul>
+<li>Particle effects (trails behind moving bodies) are now proper streaks drawn from real geometry, and much cheaper than the old implementation. The old implementation has been phased out.</li>
+</ul>
+<h3 id="camera">Camera</h3>
+<ul>
+<li>The camera speed now follows a smooth curve across the whole range of distances, from walking on a planet to crossing the Galaxy, instead of jumping in steps or stalling at the far end. The curve behaves the same with a distance scale in VR as without it.</li>
+<li>Satellite and spacecraft sizes in VR are scaled more gently with the distance scale, so a spacecraft is no longer blown up out of all proportion.</li>
+<li>A new toggle in the gamepad/VR camera settings enables or disables the star distance speed scaling.</li>
+</ul>
+<h3 id="objects-and-orbits">Objects and orbits</h3>
+<ul>
+<li>Bodies can be oriented from their rotation pole, the way the IAU publishes it, instead of from an axial tilt and an inclination. Retrograde bodies can just get a negative rotation period.</li>
+<li>Orbits can say which plane their elements are measured in: the plane inherited from the parent, the parent&rsquo;s equator, the parent&rsquo;s orbital plane, the ecliptic, or the Laplace plane. The JPL conventions are supported.</li>
+<li>A new <code>inheritOpacity</code> setting detaches an object from the brightness fade of its parent, which volumes need in order to stay visible when an ancestor fades out. Andromeda in the NBG catalog is visible from Earth, but the rest of the galaxies only fade in as we leave the Milky Way.</li>
+<li>Orbital element groups now accept several names per object.</li>
+<li>Particle and star catalogs can ship quality-specific files, so a lower graphics setting can load a lighter version of the same catalog. First user of this is the Saturn rings dataset.</li>
+<li>Models without texture coordinates get them generated automatically, so they can be textured from the object description. Used for DAMIT asteroid models.</li>
+<li>Orbits of asteroids and other element sets on macOS no longer jitter, by solving their positions on the CPU (the GPU path is still used elsewhere, and the choice can be forced).</li>
+<li>Add scaffolding to support volumetric clouds. Still WIP.</li>
+</ul>
+<h3 id="filters">Filters</h3>
+<ul>
+<li>The dataset filter now supports categorical attributes, not only numerical ones, with tooltips for value ranges and categories.</li>
+</ul>
+<h3 id="settings-and-interface">Settings and interface</h3>
+<ul>
+<li>The distance scale of desktop and VR mode is now a configuration setting instead of being fixed in the program. Do not touch it unless you know what you are doing!</li>
+<li>On macOS the <code>gaiasky://</code> links are off by default, which brings back the native window controls (close, minimize, zoom). They can be turned back on in the configuration, at the cost of those controls. Fixes <a href="https://codeberg.org/gaiasky/gaiasky/issues/948">#948</a>.</li>
+<li>New splash image for Gaia Sky 4, commemorating the launch of Gaia and the Gaia DR4 release with the Gaia fairing image.</li>
+</ul>
+<h2 id="bug-fixes">Bug Fixes</h2>
+<h3 id="sky-and-atmosphere">Sky and atmosphere</h3>
+<ul>
+<li>The atmospheres are no longer blended additively. The Milky Way panorama, the star fields and the stars were all still there behind a fully lit daytime sky, which made the sky brighter than it should be and washed out the whole frame. A bright sky now hides what is behind it, and a dark night sky leaves it untouched.</li>
+<li>The Sun stays visible inside the atmosphere, and an eclipse now dims the sky and brings the stars back, as it should.</li>
+</ul>
+<h3 id="rendering">Rendering</h3>
+<ul>
+<li>Shadows on planets are decoded correctly, which fixes the opacity of the shadowed areas and the black band past the edge of the shadow map.</li>
+<li>Instanced sets (stars, particles) no longer draw stale or wrong numbers of items after being rebuilt, and some particle and element datasets no longer draw the wrong amount of geometry.</li>
+<li>Volumes no longer erase the passes drawn after them, which fixes the aurora.</li>
+<li>Volumes no longer vanish entirely at very large distance scales.</li>
+<li>The color correction (levels) no longer applies gamma twice.</li>
+</ul>
+<h3 id="distance-scales-and-vr">Distance scales and VR</h3>
+<ul>
+<li>Planets are no longer left untiled, and the atmospheric fog no longer blows out, when a distance scale other than 1 is in use.</li>
+<li>Particles and element sets keep their apparent size at large distance scales instead of shrinking.</li>
+<li>Annotation labels reappear with large distance scale settings, and labels of billboard groups no longer come out at the wrong size.</li>
+<li>Saturn&rsquo;s shadows no longer break in VR.</li>
+</ul>
+<h3 id="camera-and-interface">Camera and interface</h3>
+<ul>
+<li>Camera speed is no longer pinned to a crawl by bodies that have already faded out.</li>
+<li>Tab no longer moves the keyboard focus out of the dialog or window you are in.</li>
+<li>The keyboard focus goes straight to the filter field when opening the dataset manager.</li>
+<li>Press <code>f</code> in the dataset manager to focus the filter.</li>
+<li>Dataset visibility icons work again in the scene context menu.</li>
+<li>The elevation scale slider is only shown when it applies.</li>
+<li>The version listing of <code>-v</code> is aligned.</li>
+<li>Welcome and loading backgrounds use linear filtering.</li>
+</ul>
+<h3 id="orbits-and-time">Orbits and time</h3>
+<ul>
+<li>Orbits built from TLE (two-line elements, like the ISS, GPS and other satellites) were one day off in their epoch, and are now where they should be. Fixes <a href="https://codeberg.org/gaiasky/gaiasky/issues/826">#826</a>.</li>
+<li>Starting the time no longer crashes when an object&rsquo;s coordinates are missing. Part of <a href="https://codeberg.org/gaiasky/gaiasky/issues/941">#941</a>.</li>
+</ul>
+<h3 id="datasets">Datasets</h3>
+<ul>
+<li>Reading octal-tree datasets no longer produces wrong indices and bounds. Part of <a href="https://codeberg.org/gaiasky/gaiasky/issues/944">#944</a>.</li>
+<li>A malformed or empty body no longer crashes the program.</li>
+<li>Charon added to the Italian translation of object names. Fixes <a href="https://codeberg.org/gaiasky/gaiasky/issues/949">#949</a>.</li>
+</ul>
+<h2 id="notes-on-upgrading">Notes on upgrading</h2>
+<ul>
+<li>The configuration file is updated automatically on first run.</li>
+<li>The URL protocol handler is off by default on macOS and must be enabled in the configuration to be used.</li>
+<li>The old light scattering effect and the old particle effects are gone.</li>
+</ul>
+<h2 id="build">Build</h2>
+<ul>
+<li>Gradle 9.9.1, and the bundled Java runtime is 26.0.2.</li>
+</ul>
+</section>
+<p class="center-text" style="padding: 30px;"><a href="/downloads/releases"><i class="gs-mdi-arrow-left-bold-circle"></i> Back to releases</a>
+</p>
+
+		</div>
+	</main>
+	
+
+	<svg class="separator-round" viewBox="0 0 300 10" version="1.1" id="svg1" xmlns="http://www.w3.org/2000/svg"
+  xmlns:svg="http://www.w3.org/2000/svg">
+  <defs id="defs1">
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath1">
+      <rect style="fill:#b43b3b;fill-opacity:1;stroke-width:0.00635" id="rect2" width="299.9993" height="29.660421"
+        x="0" y="0.33865452" />
+    </clipPath>
+  </defs>
+  <g id="layer1">
+    <ellipse style="fill-opacity:1;stroke-width:0.00619539" id="path2" cx="150.07234" cy="69.112022" rx="309.32037"
+      ry="67.588165" />
+  </g>
+</svg>
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="footer-social">
+          <ul>
+            
+            <li><a href="/index.xml" title="RSS" alt="RSS">
+                <i class="i gs-mdi-rss-box"></i>
+              </a></li>
+            
+            <li><a href="https://bsky.app/profile/gaiasky.bsky.social" title="BlueSky" alt="BlueSky">
+                <i class="i gs-ri-bluesky-fill"></i>
+              </a></li>
+            
+            <li><a href="https://mastodon.social/@jumpinglangur" title="Mastodon" alt="Mastodon">
+                <i class="i gs-ri-mastodon-fill"></i>
+              </a></li>
+            
+            <li><a href="https://youtube.com/@gaiaskydev" title="YouTube" alt="YouTube">
+                <i class="i gs-ri-youtube-fill"></i>
+              </a></li>
+            
+            <li><a href="https://codeberg.org/gaiasky/gaiasky" title="Codeberg" alt="Codeberg">
+                <i class="i gs-codeberg"></i>
+              </a></li>
+            
+            <li><a href="mailto:tsagrista@ari.uni-heidelberg.de?subject=Gaia%20Sky" title="Email" alt="Email">
+                <i class="i gs-material-symbols-mail-rounded"></i>
+              </a></li>
+            
+          </ul>
+        </div>
+        <div class="ce-row">
+          
+          <div class="ce-column">
+            <figure class="image">
+              <a href="https://zah.uni-heidelberg.de">
+                <img class="ack-img" src="/img/zah.png" loading="lazy" alt="ZAH" title="ZAH">
+              </a>
+            </figure>
+          </div>
+          
+          <div class="ce-column">
+            <figure class="image">
+              <a href="https://www.dlr.de">
+                <img class="ack-img" src="/img/dlr.png" loading="lazy" alt="DLR" title="DLR">
+              </a>
+            </figure>
+          </div>
+          
+          <div class="ce-column">
+            <figure class="image">
+              <a href="https://www.bmftr.bund.de">
+                <img class="ack-img" src="/img/bftr.png" loading="lazy" alt="BMFTR" title="BMFTR">
+              </a>
+            </figure>
+          </div>
+          
+        </div>
+        <nav>
+          <ul class="bottomlinks">
+            
+            <li>
+              <a href="/contact/" title="Contact Us" alt="Contact Us">
+                Contact Us
+              </a>
+            </li>
+            
+            <li>
+              <a href="/news/" title="News" alt="News">
+                News
+              </a>
+            </li>
+            
+            <li>
+              <a href="/downloads/" title="Downloads" alt="Downloads">
+                Downloads
+              </a>
+            </li>
+            
+            <li>
+              <a href="https://docs.gaiasky.space" title="Docs" alt="Docs">
+                Docs
+              </a>
+            </li>
+            
+            <li>
+              <a href="/media/" title="Gallery" alt="Gallery">
+                Gallery
+              </a>
+            </li>
+            
+            <li>
+              <a href="/downloads/releases/" title="Old Releases" alt="Old Releases">
+                Old Releases
+              </a>
+            </li>
+            
+            <li>
+              <a href="/resources/" title="Resources" alt="Resources">
+                Resources
+              </a>
+            </li>
+            
+            <li>
+              <a href="/resources/datasets/" title="Datasets" alt="Datasets">
+                Datasets
+              </a>
+            </li>
+            
+            <li>
+              <a href="/licenses/" title="Licenses" alt="Licenses">
+                Licenses
+              </a>
+            </li>
+            
+            <li>
+              <a href="/privacypolicy/" title="Privacy" alt="Privacy">
+                Privacy
+              </a>
+            </li>
+            
+          </ul>
+        </nav>
+        <p>© 2026 The Gaia Sky Project</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+</body>
+
+</html>
