@@ -5,16 +5,58 @@
     <loc>https://gaiasky.space/search/</loc>
     <lastmod>2026-01-23T08:34:37+01:00</lastmod>
   </url><url>
+    <loc>https://gaiasky.space/tags/dataset/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/dr4/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/exoplanets/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
     <loc>https://gaiasky.space/</loc>
-    <lastmod>2026-12-07T10:05:00+01:00</lastmod>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/news/2026/qso-exoplanets-datasets/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/qso/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/quasars/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/art/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/astronomy/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/constellation/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/news/2026/constellation-art/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/gaia-sky/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/preview/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/rendering/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/video/</loc>
+    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/news/2026/gaiasky_4.0.1/</loc>
     <lastmod>2026-12-04T09:45:19+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/release/</loc>
-    <lastmod>2026-12-04T09:45:19+01:00</lastmod>
-  </url><url>
-    <loc>https://gaiasky.space/tags/</loc>
     <lastmod>2026-12-04T09:45:19+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/downloads/releases/v4.0.1/</loc>
@@ -50,19 +92,10 @@
     <loc>https://gaiasky.space/news/2026/gaiasky_3.9.0/</loc>
     <lastmod>2026-10-22T08:49:39+02:00</lastmod>
   </url><url>
-    <loc>https://gaiasky.space/tags/astronomy/</loc>
-    <lastmod>2026-10-20T13:15:11+02:00</lastmod>
-  </url><url>
-    <loc>https://gaiasky.space/tags/gaia-sky/</loc>
-    <lastmod>2026-10-20T13:15:11+02:00</lastmod>
-  </url><url>
     <loc>https://gaiasky.space/tags/galaxy/</loc>
     <lastmod>2026-10-20T13:15:11+02:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/milky-way/</loc>
-    <lastmod>2026-10-20T13:15:11+02:00</lastmod>
-  </url><url>
-    <loc>https://gaiasky.space/tags/rendering/</loc>
     <lastmod>2026-10-20T13:15:11+02:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/videos/</loc>
@@ -108,9 +141,6 @@
     <lastmod>2026-09-29T08:58:55+02:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/datasets/</loc>
-    <lastmod>2026-09-29T08:58:55+02:00</lastmod>
-  </url><url>
-    <loc>https://gaiasky.space/tags/dr4/</loc>
     <lastmod>2026-09-29T08:58:55+02:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/news/2026/gaia-dr4-catalogs/</loc>
@@ -352,9 +382,6 @@
   </url><url>
     <loc>https://gaiasky.space/downloads/releases/v3.6.7/</loc>
     <lastmod>2025-07-21T12:15:33+02:00</lastmod>
-  </url><url>
-    <loc>https://gaiasky.space/tags/dataset/</loc>
-    <lastmod>2025-02-18T10:21:19+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/moon/</loc>
     <lastmod>2025-02-18T10:21:19+01:00</lastmod>
