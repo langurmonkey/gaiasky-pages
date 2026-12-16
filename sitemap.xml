@@ -5,6 +5,21 @@
     <loc>https://gaiasky.space/search/</loc>
     <lastmod>2026-01-23T08:34:37+01:00</lastmod>
   </url><url>
+    <loc>https://gaiasky.space/</loc>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/news/2026/gaiasky_4.0.2/</loc>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/release/</loc>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/tags/</loc>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/downloads/releases/v4.0.2/</loc>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
+  </url><url>
     <loc>https://gaiasky.space/tags/dataset/</loc>
     <lastmod>2026-12-09T14:53:16+01:00</lastmod>
   </url><url>
@@ -14,9 +29,6 @@
     <loc>https://gaiasky.space/tags/exoplanets/</loc>
     <lastmod>2026-12-09T14:53:16+01:00</lastmod>
   </url><url>
-    <loc>https://gaiasky.space/</loc>
-    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
-  </url><url>
     <loc>https://gaiasky.space/news/2026/qso-exoplanets-datasets/</loc>
     <lastmod>2026-12-09T14:53:16+01:00</lastmod>
   </url><url>
@@ -24,9 +36,6 @@
     <lastmod>2026-12-09T14:53:16+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/quasars/</loc>
-    <lastmod>2026-12-09T14:53:16+01:00</lastmod>
-  </url><url>
-    <loc>https://gaiasky.space/tags/</loc>
     <lastmod>2026-12-09T14:53:16+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/art/</loc>
@@ -53,13 +62,10 @@
     <loc>https://gaiasky.space/tags/video/</loc>
     <lastmod>2026-12-09T14:53:16+01:00</lastmod>
   </url><url>
-    <loc>https://gaiasky.space/news/2026/gaiasky_4.0.1/</loc>
-    <lastmod>2026-12-04T09:45:19+01:00</lastmod>
-  </url><url>
-    <loc>https://gaiasky.space/tags/release/</loc>
-    <lastmod>2026-12-04T09:45:19+01:00</lastmod>
-  </url><url>
     <loc>https://gaiasky.space/downloads/releases/v4.0.1/</loc>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
+  </url><url>
+    <loc>https://gaiasky.space/news/2026/gaiasky_4.0.1/</loc>
     <lastmod>2026-12-04T09:45:19+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/news/2026/gaiasky-4-trailer/</loc>
@@ -783,7 +789,7 @@
     <lastmod>2026-10-27T08:24:34+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/resources/datasets/</loc>
-    <lastmod>2026-12-07T10:05:00+01:00</lastmod>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/downloads/</loc>
     <lastmod>2026-01-27T14:04:08+01:00</lastmod>
@@ -804,7 +810,7 @@
     <lastmod>2026-10-27T08:24:34+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/downloads/releases/</loc>
-    <lastmod>2026-12-04T09:45:19+01:00</lastmod>
+    <lastmod>2026-12-16T13:15:28+01:00</lastmod>
   </url><url>
     <loc>https://gaiasky.space/tags/principles/</loc>
     <lastmod>2025-05-16T11:18:50+02:00</lastmod>

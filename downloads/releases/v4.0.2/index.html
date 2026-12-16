@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+	<meta charset="utf-8">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Release 4.0.2.c3ba10af6 | Gaia Sky</title>
+<meta name="description" content="Get Gaia Sky for your system">
+<meta name="author" content="tsagrista">
+<meta name="theme-color" content="#181818">
+<link rel="icon" type="image/png" href="https://gaiasky.space/img/icon.png">
+<link rel="canonical" href="https://gaiasky.space/downloads/releases/v4.0.2/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Gaia Sky">
+<meta property="og:title" content="Release 4.0.2.c3ba10af6 | Gaia Sky">
+<meta property="og:description" content="Get Gaia Sky for your system">
+<meta property="og:url" content="https://gaiasky.space/downloads/releases/v4.0.2/">
+<meta property="og:image" content="https://gaiasky.space/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Release 4.0.2.c3ba10af6 | Gaia Sky">
+<meta property="og:locale" content="en_US">
+<meta name="generator" content="Hugo 0.172.3">
+
+
+<script>
+  (function () {
+    var bgm = [
+      'asteroids.avif', 'aurora-top.avif', 'backlit.avif', 'blackhole.avif',
+      'blur.avif', 'cluster.avif', 'constel.avif', 'crab.avif', 'datasets.avif',
+      'dramatic.avif', 'earth.avif', 'earthrise.avif', 'earthgal.avif',
+      'enterprise.avif', 'euclid.avif', 'exoplanet.avif', 'exoplanets.avif',
+      'gaia.avif', 'hst3.avif', 'iss2.avif', 'landscape.avif', 'mooncloseup.avif',
+      'moonsurface.avif', 'saturn.avif', 'scattering.avif', 'sdss.avif',
+      'sunset.avif', 'trifid.avif', 'voyager.avif'];
+    var name = bgm[Math.floor(Math.random() * bgm.length)];
+    var base = 'https:\/\/gaiasky.space\/img\/backgrounds\/';
+    var root = document.documentElement.style;
+    
+    
+    root.setProperty('--bg-image', 'url("' + base + name + '")');
+    root.setProperty('--bg-image-sm', 'url("' + base + 'sm/' + name + '")');
+  })();
+</script>
+
+
+
+<link rel="stylesheet" href="https://gaiasky.space/css/theme-yellow.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/bootstrap.min.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/gaiasky.css" />
+<link rel="stylesheet" href="https://gaiasky.space/webfonts/gaiasky-icons.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/downloads.css" />
+<link rel="stylesheet" href="https://gaiasky.space/css/releases.css" />
+<style>
+  @font-face {
+    font-family: Ethnocentric;
+    src: url('https://gaiasky.space/webfonts/ethnocentric.ttf');
+  }
+</style>
+
+
+<script src="https://gaiasky.space/js/reveal.js" defer></script>
+<script src="https://gaiasky.space/js/starfield.js" defer></script>
+
+</head>
+
+<body>
+	
+<header>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        
+        <nav class="navbar navbar-default">
+          <div class="container-fluid">
+            
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle collapsed" aria-expanded="false"
+                aria-controls="bs-example-navbar-collapse-1" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              <a class="navbar-brand" href="https://gaiasky.space/">
+                <img src="https://gaiasky.space/img/gaia-white.svg" alt="Release 4.0.2.c3ba10af6 Logo" aria-label="Release 4.0.2.c3ba10af6">
+              </a>
+            </div>
+            
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+              <ul class="nav navbar-nav navbar-right">
+                
+                <li>
+                  <a class="" href="/" >
+                    Home
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/news/" >
+                    News
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/media/" >
+                    Gallery
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="active" href="/downloads/" >
+                    Downloads
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/docs/" >
+                    Docs
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/resources/" >
+                    Resources
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="" href="/contact/" >
+                    Contact
+                  </a>
+                </li>
+                
+                <li class="nav-icon-item">
+                  <a class="" href="https://codeberg.org/gaiasky/gaiasky" title="Source repository">
+                    <i class="gs-codeberg"></i>  
+                  </a>
+                </li>
+                
+                <li class="nav-icon-item">
+                  <a class="" href="/search/" title="Search">
+                    <i class="gs-raphael-search"></i> 
+                  </a>
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+<script>
+  
+  (function () {
+    var btn = document.querySelector('button.navbar-toggle');
+    var menu = btn && document.getElementById(btn.getAttribute('data-target').slice(1));
+    if (!menu) return;
+    btn.addEventListener('click', function () {
+      var open = menu.classList.toggle('in');
+      btn.classList.toggle('collapsed', !open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
+
+
+	
+	<main>
+		<div class="page-content">
+			<div id="breadcrumbs">
+  <ul>
+    <li><a href="/">Gaia Sky</a></li>
+    <li><a href="/downloads/">Downloads</a></li>
+    <li><a href="/downloads/releases/">Old Releases</a></li>
+    <li><a href="/downloads/releases/v4.0.2/">Release 4.0.2.c3ba10af6</a></li>
+  </ul>
+</div>
+			
+
+<aside id="toc">
+  <details>
+    <summary>
+      <h4>Page contents</h4>
+    </summary>
+    <nav id="TableOfContents">
+  <ul>
+    <li><a href="#features">Features</a>
+      <ul>
+        <li><a href="#search-and-navigation">Search and navigation</a></li>
+        <li><a href="#objects-and-data">Objects and data</a></li>
+        <li><a href="#constellations">Constellations</a></li>
+        <li><a href="#preferences-and-connections">Preferences and connections</a></li>
+        <li><a href="#rendering-and-performance">Rendering and performance</a></li>
+        <li><a href="#vr-ui-and-translations">VR, UI and translations</a></li>
+      </ul>
+    </li>
+    <li><a href="#bug-fixes">Bug Fixes</a></li>
+  </ul>
+</nav>
+  </details>
+</aside>
+
+
+			
+			<div class="download-container">
+<div id="download-title">
+<i class="gs-mdi-tag"></i>
+Gaia Sky <span class="downloads-version">4.0.2</span> 
+<time class="downloads-releasedate" datetime="2026-12-16T12:17:52" title="Published: 2026-12-16T12:17:52"><i class="gs-mdi-calendar"></i> 2026-12-16</time>
+<div class="downloads-build"><i class="gs-mdi-script-text"></i> <a href="#release-notes">Release notes</a> &mdash; Build <a href="https://codeberg.org/gaiasky/gaiasky/commit/c3ba10af6" target="_blank">c3ba10af6</a></div></div>
+<div class="download-section">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky-4.0.2.c3ba10af6.tar.gz" class="download-button"><i class="gs-mdi-zip-box icon-button"></i> TGZ package <code>.tar.gz</code><span class="download-sub">gaiasky-4.0.2.c3ba10af6.tar.gz</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky-4.0.2.c3ba10af6.tar.gz.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_4.0.2.c3ba10af6_x86_64.appimage" class="download-button"><i class="gs-material-symbols-box icon-button"></i> AppImage <code>.appimage</code><span class="download-sub">gaiasky_4.0.2.c3ba10af6_x86_64.appimage</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_4.0.2.c3ba10af6_x86_64.appimage.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.deb" class="download-button"><i class="gs-mdi-debian icon-button"></i> DEB package <code>.deb</code><span class="download-sub">gaiasky_linux_4_0_2.deb</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.deb.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.rpm" class="download-button"><i class="gs-mdi-fedora icon-button"></i> RPM package <code>.rpm</code><span class="download-sub">gaiasky_linux_4_0_2.rpm</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.rpm.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.sh" class="download-button"><i class="gs-token-unix icon-button"></i> UNIX Installer <code>.sh</code><span class="download-sub">gaiasky_linux_4_0_2.sh</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.sh.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.tar.gz" class="download-button"><i class="gs-mdi-zip-box icon-button"></i> TGZ package <code>.tar.gz</code><span class="download-sub">gaiasky_linux_4_0_2.tar.gz</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_linux_4_0_2.tar.gz.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_macos_4_0_2.dmg" class="download-button"><i class="gs-fa6-brands-apple icon-button"></i> macOS <code>.dmg</code><span class="download-sub">gaiasky_macos_4_0_2.dmg</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_macos_4_0_2.dmg.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_windows-x64_4_0_2.exe" class="download-button"><i class="gs-fa6-brands-windows icon-button"></i> Windows x86-64 <code>.exe</code><span class="download-sub">gaiasky_windows-x64_4_0_2.exe</span></a>
+<span class="signature">
+<a href="https://gaia.ari.uni-heidelberg.de/gaiasky/releases/4.0.2.c3ba10af6/gaiasky_windows-x64_4_0_2.exe.sig">signature</a>  by  <a href="https://keyserver.ubuntu.com/pks/lookup?search=0x448C2B189756743013D5F7C22FD2A59C1D734C1F&fingerprint=on&op=index">tsagrista</a>
+</span>
+</div>
+</div>
+<section class="release-notes">
+<h1 id="release-notes">Release Notes</h1>
+<p>This release adds configurable external URLs and connection tests, sky coordinate search, minimap navigation, JSON export and new constellation visibility controls. It also brings rendering, VR and UI improvements and fixes several bugs.</p>
+<h2 id="features">Features</h2>
+<h3 id="search-and-navigation">Search and navigation</h3>
+<ul>
+<li>Search for sky coordinates in RA/Dec, using degrees or hours, minutes and seconds. Gaia Sky switches to free camera mode and points at the coordinates(<a href="https://codeberg.org/gaiasky/gaiasky/issues/960">#960</a>).</li>
+<li>Update default Sesame URL to</li>
+<li>Click on any of the minimap views to move the camera to that position(<a href="https://codeberg.org/gaiasky/gaiasky/issues/959">#959</a>.</li>
+</ul>
+<h3 id="objects-and-data">Objects and data</h3>
+<ul>
+<li>Procedurally generated planets and galaxies are now clearly marked as such in the camera info panel and object info window (<a href="https://codeberg.org/gaiasky/gaiasky/issues/956">#956</a>).</li>
+<li>The data info window can now export the data of the current object as JSON, to the clipboard or to a file.</li>
+<li>The procedural planet generation window can copy the surface, cloud and atmosphere setup to the clipboard as JSON.</li>
+</ul>
+<h3 id="constellations">Constellations</h3>
+<ul>
+<li>Added constellation art, originally created for Stellarium by Johan Meuris. Requires a base data package update.</li>
+<li>Constellation lines, boundaries and art can now be toggled separately in the visibility pane.</li>
+<li>Constellation boundaries are hidden unless constellations are enabled.</li>
+<li><kbd>Shift</kbd>+<kbd>B</kbd> is now mapped to constellation art by default.</li>
+</ul>
+<h3 id="preferences-and-connections">Preferences and connections</h3>
+<ul>
+<li>REST server tab in the preferences window renamed to &ldquo;Connections&rdquo;.</li>
+<li>All external URLs are configurable in the new Connections tab: data mirrors, Gaia archive (TAP), Gaia single source viewer, SIMBAD and Sesame.</li>
+<li>Data mirrors can be listed one per line, in order of preference, and tested from the window.</li>
+<li>Sesame name discovery can be enabled or disabled from the same tab.</li>
+<li>The <code>program::url</code> settings now use <code>dataMirrors</code>, <code>dataDescriptorFiles</code>, <code>tap</code>, <code>singleSource</code> and <code>simbad</code>. The old <code>dataMirror</code> and <code>dataDescriptor</code> keys are no longer read.</li>
+</ul>
+<h3 id="rendering-and-performance">Rendering and performance</h3>
+<ul>
+<li>Dynamic resolution and buffer settings moved to the Performance tab. Low-resolution buffer scale and maximum height can now be adjusted there and in the configuration file.</li>
+<li>Dynamic resolution now uses GPU time instead of frame time.</li>
+<li>Reworked automatic exposure. Target brightness, range and adaptation times can be adjusted in the preferences window and configuration file.</li>
+<li>Light shafts now support up to three light sources, for systems with two or three stars.</li>
+<li>Rework star streak effect to remove seams and make fades and resets smoother.</li>
+<li>Added a skybox overlay group for skyboxes drawn over the background.</li>
+<li>OpenGL version selection at startup rewritten, with fallback to older versions. Added <code>--opengl-version</code> to force a specific version.</li>
+<li>In VR, the OpenGL version range is now queried from the active OpenXR runtime.</li>
+<li>Improved shader cache reliability and added a per-driver cache directory.</li>
+</ul>
+<h3 id="vr-ui-and-translations">VR, UI and translations</h3>
+<ul>
+<li>Added OpenXR ARM64 Linux natives, for Steam Frame.</li>
+<li>Reworked UI skin so icons and controls stay sharp when scaled.</li>
+<li>New look for checkboxes and radio buttons.</li>
+<li>The camera info panel now uses icon-only buttons for info, archive and SIMBAD.</li>
+<li>Bookmarks in camera info panel and context menu now use the bookmark icon.</li>
+<li>Added an external link icon to the top links in the archive view window.</li>
+<li>Fixed controller navigation: tab switching and stick scrolling now work in windows and the welcome screen.</li>
+<li>Updated the Bulgarian translation.</li>
+</ul>
+<h2 id="bug-fixes">Bug Fixes</h2>
+<ul>
+<li>Archive connection errors now show the HTTP status code instead of an internal object name.</li>
+<li>Fixed a crash in the UCD parser with some datasets (<a href="https://codeberg.org/gaiasky/gaiasky/issues/962">#962</a>).</li>
+<li>Stars with an out-of-range B-V color index no longer render black (<a href="https://codeberg.org/gaiasky/gaiasky/issues/953">#953</a>).</li>
+<li>The Sesame resolver now follows redirects (<a href="https://codeberg.org/gaiasky/gaiasky/issues/957">#957</a>).</li>
+<li>Fixed a crash in SAMP and a dependency conflict with the Eclipse SAX package.</li>
+<li>Fixed the procedural galaxy window opening at the wrong position. It now opens at the top-left, like the procedural planet window.</li>
+<li>Fixed a regression with the constellation title in the visibility pane.</li>
+</ul>
+</section>
+<p class="center-text" style="padding: 30px;"><a href="/downloads/releases"><i class="gs-mdi-arrow-left-bold-circle"></i> Back to releases</a>
+</p>
+
+		</div>
+	</main>
+	
+
+	<svg class="separator-round" viewBox="0 0 300 10" version="1.1" id="svg1" xmlns="http://www.w3.org/2000/svg"
+  xmlns:svg="http://www.w3.org/2000/svg">
+  <defs id="defs1">
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath1">
+      <rect style="fill:#b43b3b;fill-opacity:1;stroke-width:0.00635" id="rect2" width="299.9993" height="29.660421"
+        x="0" y="0.33865452" />
+    </clipPath>
+  </defs>
+  <g id="layer1">
+    <ellipse style="fill-opacity:1;stroke-width:0.00619539" id="path2" cx="150.07234" cy="69.112022" rx="309.32037"
+      ry="67.588165" />
+  </g>
+</svg>
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="footer-social">
+          <ul>
+            
+            <li><a href="/index.xml" title="RSS" alt="RSS">
+                <i class="i gs-mdi-rss-box"></i>
+              </a></li>
+            
+            <li><a href="https://bsky.app/profile/gaiasky.bsky.social" title="BlueSky" alt="BlueSky">
+                <i class="i gs-ri-bluesky-fill"></i>
+              </a></li>
+            
+            <li><a href="https://mastodon.social/@jumpinglangur" title="Mastodon" alt="Mastodon">
+                <i class="i gs-ri-mastodon-fill"></i>
+              </a></li>
+            
+            <li><a href="https://youtube.com/@gaiaskydev" title="YouTube" alt="YouTube">
+                <i class="i gs-ri-youtube-fill"></i>
+              </a></li>
+            
+            <li><a href="https://codeberg.org/gaiasky/gaiasky" title="Codeberg" alt="Codeberg">
+                <i class="i gs-codeberg"></i>
+              </a></li>
+            
+            <li><a href="mailto:tsagrista@ari.uni-heidelberg.de?subject=Gaia%20Sky" title="Email" alt="Email">
+                <i class="i gs-material-symbols-mail-rounded"></i>
+              </a></li>
+            
+          </ul>
+        </div>
+        <div class="ce-row">
+          
+          <div class="ce-column">
+            <figure class="image">
+              <a href="https://zah.uni-heidelberg.de">
+                <img class="ack-img" src="/img/zah.png" loading="lazy" alt="ZAH" title="ZAH">
+              </a>
+            </figure>
+          </div>
+          
+          <div class="ce-column">
+            <figure class="image">
+              <a href="https://www.dlr.de">
+                <img class="ack-img" src="/img/dlr.png" loading="lazy" alt="DLR" title="DLR">
+              </a>
+            </figure>
+          </div>
+          
+          <div class="ce-column">
+            <figure class="image">
+              <a href="https://www.bmftr.bund.de">
+                <img class="ack-img" src="/img/bftr.png" loading="lazy" alt="BMFTR" title="BMFTR">
+              </a>
+            </figure>
+          </div>
+          
+        </div>
+        <nav>
+          <ul class="bottomlinks">
+            
+            <li>
+              <a href="/contact/" title="Contact Us" alt="Contact Us">
+                Contact Us
+              </a>
+            </li>
+            
+            <li>
+              <a href="/news/" title="News" alt="News">
+                News
+              </a>
+            </li>
+            
+            <li>
+              <a href="/downloads/" title="Downloads" alt="Downloads">
+                Downloads
+              </a>
+            </li>
+            
+            <li>
+              <a href="https://docs.gaiasky.space" title="Docs" alt="Docs">
+                Docs
+              </a>
+            </li>
+            
+            <li>
+              <a href="/media/" title="Gallery" alt="Gallery">
+                Gallery
+              </a>
+            </li>
+            
+            <li>
+              <a href="/downloads/releases/" title="Old Releases" alt="Old Releases">
+                Old Releases
+              </a>
+            </li>
+            
+            <li>
+              <a href="/resources/" title="Resources" alt="Resources">
+                Resources
+              </a>
+            </li>
+            
+            <li>
+              <a href="/resources/datasets/" title="Datasets" alt="Datasets">
+                Datasets
+              </a>
+            </li>
+            
+            <li>
+              <a href="/licenses/" title="Licenses" alt="Licenses">
+                Licenses
+              </a>
+            </li>
+            
+            <li>
+              <a href="/privacypolicy/" title="Privacy" alt="Privacy">
+                Privacy
+              </a>
+            </li>
+            
+          </ul>
+        </nav>
+        <p>© 2026 The Gaia Sky Project</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+</body>
+
+</html>
